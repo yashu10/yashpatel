@@ -1,3 +1,6 @@
+/* Self-hosted variable font (Latin) */
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 200 800; font-display: swap; src: url("assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 /* ---------- Tokens ---------- */
 :root {
   --ink: #121219;
@@ -55,7 +58,7 @@ h2 { font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.2; font-weight: 800; le
 .btn.big { font-size: 18px; font-weight: 700; padding: 18px 36px; }
 
 /* ---------- Header ---------- */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(247, 246, 243, .82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(247, 246, 243, .96); }
 .nav { display: flex; align-items: center; justify-content: space-between; padding-block: 18px; }
 .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 22px; letter-spacing: -.02em; }
 .logo-mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 20px; }
@@ -297,3 +300,7 @@ h2 { font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.2; font-weight: 800; le
 .info-grid.two { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 1000px) { .info-grid.two { grid-template-columns: 1fr; } }
 .sp-top { margin-top: 56px; }
+
+/* ---------- Performance ---------- */
+.marquee-track { will-change: transform; }
+@media (prefers-reduced-data: reduce) { .marquee-track { animation: none; } }

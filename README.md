@@ -66,7 +66,7 @@ git push -u origin main
 
 ## Notes
 
-- Fonts load from Google Fonts (Plus Jakarta Sans).
+- The font (Plus Jakarta Sans) is hosted in assets/fonts, so no external requests are needed.
 - Images are compressed WebP files (about 3 MB for the whole site). To change an image, convert your new image to `.webp` (for example at squoosh.app) and keep the same file name.
 - `assets/img/og-image.jpg` is the picture used in WhatsApp/LinkedIn link previews.
 - The design source is in Figma (page "Portfolio Website").
