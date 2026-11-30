@@ -304,3 +304,6 @@ h2 { font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.2; font-weight: 800; le
 /* ---------- Performance ---------- */
 .marquee-track { will-change: transform; }
 @media (prefers-reduced-data: reduce) { .marquee-track { animation: none; } }
+.featured + .featured { margin-top: 48px; }
+.gallery.phones.six { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 860px; }
+@media (max-width: 760px) { .gallery.phones.six { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
